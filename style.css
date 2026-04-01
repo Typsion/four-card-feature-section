@@ -1,0 +1,114 @@
+body{
+    font-family: "Poppins", sans-serif;
+    font-size: 0.95rem;
+}
+
+.title-hero{
+    margin: 5vh 0 -0.5vh 0;
+    font-weight: 200;
+    text-align: center;
+    color: hsl(234, 12%, 34%);
+}
+.title-intro{
+    margin: 0.2vh 0 0.5vh 0;
+    font-weight: 600;
+    text-align: center;
+    color: hsl(234, 12%, 34%);
+}
+main .feature{
+    font-weight: 400;
+    max-width: 70%;
+    color: hsl(234, 12%, 34%);
+    text-align: center;
+    margin: 2vh auto;
+}
+p{
+    font-weight: 400;
+    color: hsl(212, 6%, 44%);
+}
+h2{
+    font-weight: 600;
+    color: hsl(234, 12%, 34%);
+}
+
+.cards{
+    margin: 5vh auto 2vh;
+    display: grid;
+    gap: 2vw;
+    max-width: 90%;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+    grid-template-areas: 
+        "start mid1 end"
+        "start mid2 end";
+}
+
+.left-card_supervisior,
+.up-card_team,
+.down-card_karma,
+.right-card_calc{
+    display: flex;
+    flex-direction: column;
+    border-top: 0.5rem solid;
+    overflow: hidden;
+    border-radius: 0.5rem;
+    padding: 2rem;
+    margin-bottom: 2vh;
+    box-shadow: 0 0.5vh 2vh hsl(0, 0%, 75%);
+}
+
+.left-card_supervisior{
+    grid-area: start;
+    align-self: center;
+    border-color: hsl(180, 62%, 55%);
+}
+
+.up-card_team{
+    grid-area: mid1;
+    border-color: hsl(0, 78%, 62%);
+}
+
+.down-card_karma{
+    grid-area: mid2;
+    border-color: hsl(34, 97%, 64%);
+}
+
+.right-card_calc{
+    grid-area: end;
+    align-self: center;
+    border-color: hsl(212, 86%, 64%);
+}
+
+.image-card{
+    align-self: flex-end;
+    
+    max-width: 64px;
+}
+.image-card img{
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+.attribution { 
+    font-size: 0.7rem; 
+    text-align: center; 
+}
+.attribution a { 
+    color: hsl(228, 45%, 44%); 
+}
+
+@media (max-width: 50em){
+    .cards{
+        justify-items: center;
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "start"
+            "mid1"
+            "mid2"
+            "end";
+    }
+    .left-card_supervisior, .up-card_team, .down-card_karma, .right-card_calc{
+        width: 90%;  
+        max-width: 300px;
+    } 
+}
